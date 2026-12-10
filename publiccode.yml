@@ -1,0 +1,66 @@
+# This repository adheres to the publiccode.yml standard by including this
+# metadata file that makes public software easily discoverable.
+# More info at https://github.com/publiccodeyml/publiccode.yml
+
+publiccodeYmlVersion: "0.5"
+
+name: ROvis.plotly
+applicationSuite: ROvis
+url: "https://github.com/rivm-syso/ROvis.plotly"
+landingURL: "https://rivm-syso.github.io/ROvis.plotly/"
+softwareVersion: "0.1.0"
+
+logo: "man/figures/logo.png"
+
+softwareType: library
+platforms:
+  - R
+
+categories:
+  - it-development
+  - data-visualization
+
+developmentStatus: stable
+
+description:
+  en:
+    shortDescription: >-
+      Accessible, keyboard-navigable 'plotly' charts in Rijksoverheid style.
+    longDescription: >
+      ROvis.plotly provides accessible, keyboard-navigable interactive
+      charts built with 'plotly', styled to the Rijksoverheid (Dutch
+      national government) house style. It adds Rijkshuisstijl colour
+      palettes, consistent theming and keyboard navigation support, so
+      interactive 'plotly' visualisations are designed to help meet
+      government accessibility (WCAG) guidelines. Actual compliance still
+      depends on how the chart is configured and used. The package is part
+      of the ROvis family and builds on the shared colour palettes and
+      helpers provided by ROvis.utils.
+    features:
+      - Rijkshuisstijl theming for 'plotly' charts
+      - Keyboard-navigable interactive charts
+      - Consistent colour palettes for series and categories
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+
+organisation:
+  name: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
+  uri: "https://www.rivm.nl"
+
+intendedAudience:
+  countries:
+    - NL
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+maintenance:
+  type: internal
+  contacts:
+    - name: ROvis team
+      email: spin@rivm.nl
+      affiliation: Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
