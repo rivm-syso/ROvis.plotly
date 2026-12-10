@@ -14,7 +14,7 @@ logo: "man/figures/logo.png"
 
 softwareType: library
 platforms:
-  - web
+  - R
 
 categories:
   - it-development
@@ -31,10 +31,11 @@ description:
       charts built with 'plotly', styled to the Rijksoverheid (Dutch
       national government) house style. It adds Rijkshuisstijl colour
       palettes, consistent theming and keyboard navigation support, so
-      interactive 'plotly' visualisations meet government accessibility
-      (WCAG) requirements. The package is part of the ROvis family and
-      builds on the shared colour palettes and helpers provided by
-      ROvis.utils.
+      interactive 'plotly' visualisations are designed to help meet
+      government accessibility (WCAG) guidelines. Actual compliance still
+      depends on how the chart is configured and used. The package is part
+      of the ROvis family and builds on the shared colour palettes and
+      helpers provided by ROvis.utils.
     features:
       - Rijkshuisstijl theming for 'plotly' charts
       - Keyboard-navigable interactive charts
